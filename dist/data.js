@@ -745,7 +745,7 @@ window.HOTELS = [
     "tradeoff": "Room configuration is undecided. Dinner is à la carte; our estimate includes breakfast.",
     "room": "Family suite or two rooms · TBD",
     "nightlyRate": null,
-    "currency": "USD",
+    "currency": "EUR",
     "total": 5000,
     "breakfast": "Breakfast included",
     "cancellation": null,
@@ -764,7 +764,6 @@ window.HOTELS = [
         "url": "https://hotel-waldrast.com/en/living/rooms"
       }
     ],
-    "totalMax": 6000,
     "benefits": null,
     "roomNote": "Room options only: original room photos plus Family Chalet and Forestis Suite inspiration. These alternatives are labeled individually; our family suite versus two-room configuration is still undecided.",
     "gallery": [
@@ -1067,7 +1066,8 @@ window.HOTELS = [
           992
         ]
       }
-    ]
+    ],
+    "estimate": true
   },
   {
     "id": "my-arbor",
@@ -1104,7 +1104,7 @@ window.HOTELS = [
     "room": "2 Nest Suites · one with extra bed",
     "nightlyRate": null,
     "currency": "EUR",
-    "total": 7400,
+    "total": 6400,
     "breakfast": "Half board · breakfast & dinner",
     "cancellation": null,
     "bookingUrl": "https://www.my-arbor.com/en/",
