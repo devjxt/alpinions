@@ -334,7 +334,14 @@ window.HOTELS = [
           1100
         ]
       }
-    ]
+    ],
+    "googleReviews": {
+      "rating": 4.9,
+      "count": 386,
+      "url": "https://www.google.com/travel/hotels/entity/ChkI7b_Pkcntp7cCGg0vZy8xMXYzcTYwX3puEAE/reviews",
+      "retrievedAt": "December 2, 2026",
+      "sourceAge": "2 days ago"
+    }
   },
   {
     "id": "ama-stay",
@@ -709,7 +716,14 @@ window.HOTELS = [
           432
         ]
       }
-    ]
+    ],
+    "googleReviews": {
+      "rating": 4.9,
+      "count": 536,
+      "url": "https://www.google.com/travel/hotels/entity/ChkIx5r4p_7SwJUrGg0vZy8xMXE5NXJzODlrEAE/reviews",
+      "retrievedAt": "December 2, 2026",
+      "sourceAge": "yesterday"
+    }
   },
   {
     "id": "hotel-waldrast",
@@ -1067,7 +1081,14 @@ window.HOTELS = [
         ]
       }
     ],
-    "estimate": true
+    "estimate": true,
+    "googleReviews": {
+      "rating": 4.8,
+      "count": 285,
+      "url": "https://www.google.com/travel/hotels/entity/ChgIitKhj932nbW6ARoLL2cvMXRmZ2huZjAQAQ/reviews",
+      "retrievedAt": "December 2, 2026",
+      "sourceAge": "2 months ago"
+    }
   },
   {
     "id": "my-arbor",
@@ -1323,6 +1344,13 @@ window.HOTELS = [
           967
         ]
       }
-    ]
+    ],
+    "googleReviews": {
+      "rating": 4.8,
+      "count": 1910,
+      "url": "https://www.google.com/travel/hotels/entity/CgsI9JKkobiKzrCzARAB/reviews",
+      "retrievedAt": "December 2, 2026",
+      "sourceAge": "yesterday"
+    }
   }
 ];
