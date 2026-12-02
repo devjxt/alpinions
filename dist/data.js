@@ -3,7 +3,7 @@ window.TRIP_DEFAULTS = {
   "title": "Italy 2027",
   "checkIn": "2027-02-14",
   "checkOut": "2027-02-19",
-  "travelers": "",
+  "travelers": "5",
   "rooms": "",
   "tentative": true
 };
