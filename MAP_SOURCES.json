@@ -1,0 +1,19 @@
+{
+  "hotels": [
+    {"id":"olm-nature-escape","lat":46.887212,"lng":11.955505,"source":"https://www.olm.it/en/","evidence":"homepage JSON-LD"},
+    {"id":"ama-stay","lat":46.7014893353397,"lng":11.931935378784528,"source":"https://ama-stay.com/en","evidence":"homepage JSON-LD"},
+    {"id":"hotel-waldrast","lat":46.543494956820496,"lng":11.566789832489919,"source":"https://hotel-waldrast.com/en","evidence":"homepage JSON-LD"},
+    {"id":"my-arbor","lat":46.703317,"lng":11.684,"source":"https://www.my-arbor.com/en/","evidence":"homepage JSON-LD"}
+  ],
+  "areas": [
+    {"id":"kronplatz","lat":46.73849868774414,"lng":11.957799911499023,"markerType":"Summit overview","mapUrl":"https://www.kronplatz.com/en/the-kronplatz/skilifts-slopes/skimap","source":"https://www.suedtirol.info/en/en/experiences-and-events/plp-experiences/experiences-south-tyrol/pdp-experience.smgpoi7e960dbe8848a4bd12e6ff548856fe00.concordia-2000.pieve-di-marebbe-enneberg-pfarre","evidence":"Concordia 2000 JSON-LD and data-lat/data-lon"},
+    {"id":"alta-badia","lat":46.5352282,"lng":11.8926683,"markerType":"Official map overview center","mapUrl":"https://www.dolomitisuperski.com/en/live-info/ski-map/dolomiti-superski/map-for-alta-badia","evidence":"winterMapConfig data-latmap/data-lngmap on mapUrl"},
+    {"id":"cortina","lat":46.5324415,"lng":12.124802,"markerType":"Official map overview center","mapUrl":"https://www.dolomitisuperski.com/en/live-info/ski-map/dolomiti-superski/map-for-cortina-d-ampezzo","evidence":"winterMapConfig data-latmap/data-lngmap on mapUrl"},
+    {"id":"sellaronda","lat":46.512369086478714,"lng":11.811864142894024,"markerType":"Circuit overview center, not an entrance","mapUrl":"https://www.dolomitisuperski.com/en/live-info/ski-map/dolomiti-superski?skicircuits=SR-CW","reverseUrl":"https://www.dolomitisuperski.com/en/live-info/ski-map/dolomiti-superski?skicircuits=SR-ACW","evidence":"Official winterMap_v1 JS latSkicircuitsCenter/lngSkicircuitsCenter for both SR-CW and SR-ACW","description":"Ski-and-lift circuit around the Sella massif linking Alta Badia, Val Gardena, Val di Fassa and Arabba. Orange clockwise; green counterclockwise."}
+  ],
+  "context": [
+    {"text":"Kronplatz to Alta Badia requires the Piculin–Sompunt ski bus connection; it is not a continuous piste link.","source":"https://www.kronplatz.com/en/the-kronplatz/service-info/connecting-skiers"},
+    {"text":"Sellaronda is a circuit across multiple ski areas, not a standalone resort. Official guide: 44 km combined ski slopes and lifts, around six hours, depart before 10:00 and reach last pass by 15:30; check operations and weather.","source":"https://www.dolomitisuperski.com/en/experiences/winteractivities/ski-circuits/sellaronda"},
+    {"text":"Cortina covers multiple sectors. Connections toward Alta Badia involve Lagazuoi / 5 Torri and transfers; do not depict a simple uninterrupted piste between resort center markers.","source":"https://www.altabadia.org/en/sellaronda-skiing-alta-badia/ski-touring-dolomites"}
+  ]
+}

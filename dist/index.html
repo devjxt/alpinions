@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#254c3c">
+  <meta name="description" content="Compare OLM Nature Escape, AMA Stay, Hotel Waldrast, and My Arbor for a tentative five-night South Tyrol escape, February 14–19, 2027.">
+  <title>Andiamo — A stay worth sharing</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/south-tyrol-winter.webp" as="image">
+  <link rel="stylesheet" href="./fonts.css">
+  <link rel="stylesheet" href="./vendor/leaflet.css">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./data.js" defer></script>
+  <script src="./vendor/leaflet.js" defer></script>
+  <script src="./map.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="#shortlist" aria-label="Andiamo home"><span class="brand-flower" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><path d="M24 4v40M4 24h40M10 10l28 28M10 38l28-28"/></svg></span> andiamo<span class="brand-period">.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#shortlist" data-view="shortlist">The shortlist</a>
+      <a href="#compare" data-view="compare">Compare <span class="nav-count" id="compare-count">4</span></a>
+      <a href="#map" data-view="map">The map</a>
+      <a href="#vote" data-view="vote">The vote <span class="vote-dot" hidden></span></a>
+    </nav>
+    <button class="trip-button" data-action="trip"><span data-icon="luggage"></span><span id="trip-label">Italy 2027</span><span data-icon="chevron"></span></button>
+  </header>
+  <main id="main" class="wrap" tabindex="-1"></main>
+  <footer class="site-footer wrap"><div><span class="footer-brand">andiamo.</span><span>Good stays. Great company.</span></div><div><button class="text-button" data-action="about">About this preview</button><span class="footer-dot">·</span><span>Made for our Italy escape</span></div></footer>
+  <aside id="compare-tray" class="compare-tray" aria-label="Selected hotels for comparison" hidden></aside>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <dialog id="hotel-dialog" aria-labelledby="hotel-dialog-title"></dialog>
+  <dialog id="trip-dialog" class="small-dialog" aria-labelledby="trip-dialog-title"></dialog>
+  <dialog id="about-dialog" class="small-dialog" aria-labelledby="about-dialog-title"></dialog>
+</body>
+</html>
